@@ -1,0 +1,180 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4357 >>
+stream
+0.01 0.38 0.34 rg 0 589 842 6 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 30 566 Td (PHARMACIE TOUBKAL     /     MERISE) Tj ET
+0.07 0.18 0.26 rg BT /B 21 Tf 30 536 Td (Modèle organisationnel des traitements) Tj ET
+0.01 0.38 0.34 rg BT /B 10 Tf 757 566 Td (1 / 2) Tj ET
+0.07 0.18 0.26 rg 30 486 782 27 re f
+1 1 1 rg BT /B 10 Tf 35 495 Td (Opération) Tj ET
+1 1 1 rg BT /B 10 Tf 99 495 Td (Période) Tj ET
+1 1 1 rg BT /B 10 Tf 200 495 Td (Poste) Tj ET
+1 1 1 rg BT /B 10 Tf 305 495 Td (Traitement) Tj ET
+1 1 1 rg BT /B 10 Tf 642 495 Td (Résultat principal) Tj ET
+0.94 0.96 0.97 rg 30 439 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 471 Td (OP01) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 471 Td (À la connexion) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 471 Td (Système) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 471 Td (Vérifier le login, le mot de passe et le statut actif.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 471 Td (Accès autorisé) Tj ET
+0.91 0.96 0.95 rg 30 391 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 423 Td (OP02) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 423 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 423 Td (Accueil / gestion) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 423 Td (Confirmer la fermeture et revenir à la connexion.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 423 Td (Session fermée) Tj ET
+0.94 0.96 0.97 rg 30 343 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 375 Td (OP03) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 375 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 375 Td (Gestion) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 375 Td (Vérifier la catégorie, le prix, le code-barres et les liens) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 362.8 Td (existants.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 375 Td (Catalogue actualisé) Tj ET
+0.91 0.96 0.95 rg 30 295 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 327 Td (OP04) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 327 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 327 Td (Accueil / gestion) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 327 Td (Filtrer par ID, nom, code-barres ou catégorie. Afficher prix et) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 314.8 Td (stock.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 327 Td (Liste filtrée ou vide) Tj ET
+0.94 0.96 0.97 rg 30 247 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 279 Td (OP05) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 279 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 279 Td (Accueil) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 279 Td (Valider les coordonnées et préserver les ventes existantes.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 279 Td (Fiche actualisée) Tj ET
+0.91 0.96 0.95 rg 30 199 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 231 Td (OP06) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 231 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 231 Td (Accueil) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 231 Td (Rechercher un client et présenter ses coordonnées.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 231 Td (Résultats de recherche) Tj ET
+0.94 0.96 0.97 rg 30 151 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 183 Td (OP07) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 183 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 183 Td (Gestion) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 183 Td (Vérifier les champs et préserver les approvisionnements liés.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 183 Td (Fiche actualisée) Tj ET
+0.91 0.96 0.95 rg 30 103 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 135 Td (OP08) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 135 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 135 Td (Gestion) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 135 Td (Filtrer les fournisseurs et afficher leurs coordonnées.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 135 Td (Résultats de recherche) Tj ET
+0.94 0.96 0.97 rg 30 55 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 87 Td (OP09-A) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 87 Td (À la vente) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 87 Td (Caisse) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 87 Td (Saisir le panier, les quantités et le paiement.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 87 Td (Saisie prête ou refusée) Tj ET
+0.01 0.38 0.34 rg BT /R 9 Tf 30 25 Td (Nature : traitement automatique pour le poste Système, interactif pour les autres postes. Les étapes B et C exigent la réussite de l'étape précédente.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4581 >>
+stream
+0.01 0.38 0.34 rg 0 589 842 6 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 30 566 Td (PHARMACIE TOUBKAL     /     MERISE) Tj ET
+0.07 0.18 0.26 rg BT /B 21 Tf 30 536 Td (Modèle organisationnel des traitements) Tj ET
+0.01 0.38 0.34 rg BT /B 10 Tf 757 566 Td (2 / 2) Tj ET
+0.07 0.18 0.26 rg 30 486 782 27 re f
+1 1 1 rg BT /B 10 Tf 35 495 Td (Opération) Tj ET
+1 1 1 rg BT /B 10 Tf 99 495 Td (Période) Tj ET
+1 1 1 rg BT /B 10 Tf 200 495 Td (Poste) Tj ET
+1 1 1 rg BT /B 10 Tf 305 495 Td (Traitement) Tj ET
+1 1 1 rg BT /B 10 Tf 642 495 Td (Résultat principal) Tj ET
+0.94 0.96 0.97 rg 30 439 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 471 Td (OP09-B) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 471 Td (Après saisie) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 471 Td (Système) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 471 Td (Vérifier le stock disponible et calculer le total.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 471 Td (Contrôle réussi ou refus) Tj ET
+0.91 0.96 0.95 rg 30 391 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 423 Td (OP09-C) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 423 Td (Après contrôle) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 423 Td (Système) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 423 Td (Enregistrer la vente et les lignes, diminuer le stock.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 423 Td (Validation ou annulation) Tj ET
+0.94 0.96 0.97 rg 30 343 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 375 Td (OP10) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 375 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 375 Td (Caisse) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 375 Td (Sélectionner une vente. Afficher les médicaments, les quantités,) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 362.8 Td (les prix de vente enregistrés et le total.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 375 Td (Détail de la vente) Tj ET
+0.91 0.96 0.95 rg 30 295 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 327 Td (OP11-A) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 327 Td (À la livraison) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 327 Td (Réception) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 327 Td (Saisir le fournisseur, la facture, les quantités et les prix.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 327 Td (Saisie prête ou refusée) Tj ET
+0.94 0.96 0.97 rg 30 247 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 279 Td (OP11-B) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 279 Td (Après saisie) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 279 Td (Système) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 279 Td (Vérifier la facture unique, les quantités et les prix.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 279 Td (Contrôle réussi ou refus) Tj ET
+0.91 0.96 0.95 rg 30 199 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 231 Td (OP11-C) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 231 Td (Après contrôle) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 231 Td (Système) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 231 Td (Enregistrer la réception et les lignes, augmenter le stock.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 231 Td (Validation ou annulation) Tj ET
+0.94 0.96 0.97 rg 30 151 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 183 Td (OP12) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 183 Td (Sur demande) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 183 Td (Gestion) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 183 Td (Afficher les quantités et les seuils par médicament.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 183 Td (État du stock) Tj ET
+0.91 0.96 0.95 rg 30 103 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 135 Td (OP13) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 135 Td (Après mouvement) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 135 Td (Système) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 135 Td (Comparer la quantité au seuil minimal. Une égalité ne déclenche) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 122.80000000000001 Td (pas d'alerte.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 135 Td (Stock inférieur au seuil) Tj ET
+0.94 0.96 0.97 rg 30 55 782 47 re f
+0.07 0.18 0.26 rg BT /R 9.2 Tf 35 87 Td (OP14) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 99 87 Td (À l'ouverture) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 200 87 Td (Système) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 87 Td (Compter médicaments, clients, fournisseurs et ventes. Calculer le) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 305 74.79999999999995 Td (chiffre d'affaires et lister les stocks faibles.) Tj ET
+0.07 0.18 0.26 rg BT /R 9.2 Tf 642 87 Td (Indicateurs actualisés) Tj ET
+0.01 0.38 0.34 rg BT /R 9 Tf 30 25 Td (Nature : traitement automatique pour le poste Système, interactif pour les autres postes. Les étapes B et C exigent la réussite de l'étape précédente.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000454 00000 n 
+0000004862 00000 n 
+0000004996 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+9628
+%%EOF

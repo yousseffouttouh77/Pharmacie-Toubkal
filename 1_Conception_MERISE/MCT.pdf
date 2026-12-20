@@ -1,0 +1,239 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4098 >>
+stream
+0.01 0.38 0.34 rg 0 589 842 6 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 30 566 Td (PHARMACIE TOUBKAL     /     MERISE) Tj ET
+0.07 0.18 0.26 rg BT /B 21 Tf 30 536 Td (Modèle conceptuel des traitements) Tj ET
+0.01 0.38 0.34 rg BT /B 10 Tf 757 566 Td (1 / 3) Tj ET
+0.01 0.38 0.34 rg BT /R 10 Tf 30 515 Td (Chaque événement déclenche une opération. Les sorties indiquent le résultat du traitement.) Tj ET
+0.91 0.96 0.95 rg 30 474 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 40 482 Td (Connexion) Tj ET
+0.01 0.38 0.34 rg 53 464 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 49 463 Td (v) Tj ET
+0.07 0.18 0.26 rg 30 437 384 24 re f
+1 1 1 rg BT /B 11 Tf 40 445 Td (OP01   /   Authentifier) Tj ET
+0.94 0.96 0.97 rg 30 380 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 40 421 Td (Vérifier le login, le mot de passe et le statut actif.) Tj ET
+0.91 0.96 0.95 rg 30 354 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 40 363 Td (OK   /   Accès autorisé) Tj ET
+0.55 0.18 0.12 rg BT /B 9 Tf 228 363 Td (Échec   /   Accès refusé) Tj ET
+0.91 0.96 0.95 rg 428 474 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 438 482 Td (Déconnexion) Tj ET
+0.01 0.38 0.34 rg 451 464 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 447 463 Td (v) Tj ET
+0.07 0.18 0.26 rg 428 437 384 24 re f
+1 1 1 rg BT /B 11 Tf 438 445 Td (OP02   /   Fermer la session) Tj ET
+0.94 0.96 0.97 rg 428 380 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 438 421 Td (Confirmer la fermeture et revenir à la connexion.) Tj ET
+0.91 0.96 0.95 rg 428 354 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 438 363 Td (Toujours   /   Session fermée) Tj ET
+0.91 0.96 0.95 rg 30 315 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 40 323 Td (Modification du catalogue) Tj ET
+0.01 0.38 0.34 rg 53 305 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 49 304 Td (v) Tj ET
+0.07 0.18 0.26 rg 30 278 384 24 re f
+1 1 1 rg BT /B 11 Tf 40 286 Td (OP03   /   Gérer les médicaments et catégories) Tj ET
+0.94 0.96 0.97 rg 30 221 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 40 262 Td (Vérifier la catégorie, le prix, le code-barres et les liens) Tj ET
+0.07 0.18 0.26 rg BT /R 10 Tf 40 249 Td (existants.) Tj ET
+0.91 0.96 0.95 rg 30 195 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 40 204 Td (OK   /   Catalogue actualisé) Tj ET
+0.55 0.18 0.12 rg BT /B 9 Tf 228 204 Td (Échec   /   Modification refusée) Tj ET
+0.91 0.96 0.95 rg 428 315 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 438 323 Td (Recherche de médicament) Tj ET
+0.01 0.38 0.34 rg 451 305 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 447 304 Td (v) Tj ET
+0.07 0.18 0.26 rg 428 278 384 24 re f
+1 1 1 rg BT /B 11 Tf 438 286 Td (OP04   /   Consulter les médicaments) Tj ET
+0.94 0.96 0.97 rg 428 221 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 438 262 Td (Filtrer par ID, nom, code-barres ou catégorie. Afficher prix et) Tj ET
+0.07 0.18 0.26 rg BT /R 10 Tf 438 249 Td (stock.) Tj ET
+0.91 0.96 0.95 rg 428 195 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 438 204 Td (Toujours   /   Liste filtrée ou vide) Tj ET
+0.91 0.96 0.95 rg 30 156 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 40 164 Td (Modification d'une fiche client) Tj ET
+0.01 0.38 0.34 rg 53 146 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 49 145 Td (v) Tj ET
+0.07 0.18 0.26 rg 30 119 384 24 re f
+1 1 1 rg BT /B 11 Tf 40 127 Td (OP05   /   Gérer les clients) Tj ET
+0.94 0.96 0.97 rg 30 62 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 40 103 Td (Valider les coordonnées et préserver les ventes existantes.) Tj ET
+0.91 0.96 0.95 rg 30 36 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 40 45 Td (OK   /   Fiche actualisée) Tj ET
+0.55 0.18 0.12 rg BT /B 9 Tf 228 45 Td (Échec   /   Modification refusée) Tj ET
+0.91 0.96 0.95 rg 428 156 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 438 164 Td (Recherche de client) Tj ET
+0.01 0.38 0.34 rg 451 146 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 447 145 Td (v) Tj ET
+0.07 0.18 0.26 rg 428 119 384 24 re f
+1 1 1 rg BT /B 11 Tf 438 127 Td (OP06   /   Consulter les clients) Tj ET
+0.94 0.96 0.97 rg 428 62 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 438 103 Td (Rechercher un client et présenter ses coordonnées.) Tj ET
+0.91 0.96 0.95 rg 428 36 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 438 45 Td (Toujours   /   Résultats de recherche) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4334 >>
+stream
+0.01 0.38 0.34 rg 0 589 842 6 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 30 566 Td (PHARMACIE TOUBKAL     /     MERISE) Tj ET
+0.07 0.18 0.26 rg BT /B 21 Tf 30 536 Td (Modèle conceptuel des traitements) Tj ET
+0.01 0.38 0.34 rg BT /B 10 Tf 757 566 Td (2 / 3) Tj ET
+0.01 0.38 0.34 rg BT /R 10 Tf 30 515 Td (Chaque événement déclenche une opération. Les sorties indiquent le résultat du traitement.) Tj ET
+0.91 0.96 0.95 rg 30 474 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 40 482 Td (Modification d'une fiche fournisseur) Tj ET
+0.01 0.38 0.34 rg 53 464 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 49 463 Td (v) Tj ET
+0.07 0.18 0.26 rg 30 437 384 24 re f
+1 1 1 rg BT /B 11 Tf 40 445 Td (OP07   /   Gérer les fournisseurs) Tj ET
+0.94 0.96 0.97 rg 30 380 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 40 421 Td (Vérifier les champs et préserver les approvisionnements liés.) Tj ET
+0.91 0.96 0.95 rg 30 354 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 40 363 Td (OK   /   Fiche actualisée) Tj ET
+0.55 0.18 0.12 rg BT /B 9 Tf 228 363 Td (Échec   /   Modification refusée) Tj ET
+0.91 0.96 0.95 rg 428 474 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 438 482 Td (Recherche de fournisseur) Tj ET
+0.01 0.38 0.34 rg 451 464 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 447 463 Td (v) Tj ET
+0.07 0.18 0.26 rg 428 437 384 24 re f
+1 1 1 rg BT /B 11 Tf 438 445 Td (OP08   /   Consulter les fournisseurs) Tj ET
+0.94 0.96 0.97 rg 428 380 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 438 421 Td (Filtrer les fournisseurs et afficher leurs coordonnées.) Tj ET
+0.91 0.96 0.95 rg 428 354 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 438 363 Td (Toujours   /   Résultats de recherche) Tj ET
+0.91 0.96 0.95 rg 30 315 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 40 323 Td (Panier soumis) Tj ET
+0.01 0.38 0.34 rg 53 305 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 49 304 Td (v) Tj ET
+0.07 0.18 0.26 rg 30 278 384 24 re f
+1 1 1 rg BT /B 11 Tf 40 286 Td (OP09   /   Traiter la vente) Tj ET
+0.94 0.96 0.97 rg 30 221 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 40 262 Td (Contrôler les quantités et le stock. Calculer le total, enregistrer) Tj ET
+0.07 0.18 0.26 rg BT /R 10 Tf 40 249 Td (la vente et diminuer le stock en une transaction.) Tj ET
+0.91 0.96 0.95 rg 30 195 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 40 204 Td (OK   /   Vente validée  >  OP13) Tj ET
+0.55 0.18 0.12 rg BT /B 9 Tf 228 204 Td (Échec   /   Refus, stock inchangé) Tj ET
+0.91 0.96 0.95 rg 428 315 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 438 323 Td (Demande d'historique) Tj ET
+0.01 0.38 0.34 rg 451 305 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 447 304 Td (v) Tj ET
+0.07 0.18 0.26 rg 428 278 384 24 re f
+1 1 1 rg BT /B 11 Tf 438 286 Td (OP10   /   Consulter les ventes) Tj ET
+0.94 0.96 0.97 rg 428 221 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 438 262 Td (Sélectionner une vente. Afficher les médicaments, les quantités, les) Tj ET
+0.07 0.18 0.26 rg BT /R 10 Tf 438 249 Td (prix de vente enregistrés et le total.) Tj ET
+0.91 0.96 0.95 rg 428 195 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 438 204 Td (Toujours   /   Détail de la vente) Tj ET
+0.91 0.96 0.95 rg 30 156 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 40 164 Td (Livraison reçue) Tj ET
+0.01 0.38 0.34 rg 53 146 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 49 145 Td (v) Tj ET
+0.07 0.18 0.26 rg 30 119 384 24 re f
+1 1 1 rg BT /B 11 Tf 40 127 Td (OP11   /   Traiter l'approvisionnement) Tj ET
+0.94 0.96 0.97 rg 30 62 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 40 103 Td (Contrôler la facture, le fournisseur et les lignes. Enregistrer la) Tj ET
+0.07 0.18 0.26 rg BT /R 10 Tf 40 90 Td (réception et augmenter le stock en une transaction.) Tj ET
+0.91 0.96 0.95 rg 30 36 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 40 45 Td (OK   /   Stock augmenté  >  OP13) Tj ET
+0.55 0.18 0.12 rg BT /B 9 Tf 228 45 Td (Échec   /   Refus, stock inchangé) Tj ET
+0.91 0.96 0.95 rg 428 156 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 438 164 Td (Consultation du stock) Tj ET
+0.01 0.38 0.34 rg 451 146 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 447 145 Td (v) Tj ET
+0.07 0.18 0.26 rg 428 119 384 24 re f
+1 1 1 rg BT /B 11 Tf 438 127 Td (OP12   /   Consulter le stock) Tj ET
+0.94 0.96 0.97 rg 428 62 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 438 103 Td (Afficher les quantités et les seuils par médicament.) Tj ET
+0.91 0.96 0.95 rg 428 36 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 438 45 Td (Toujours   /   État du stock) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2696 >>
+stream
+0.01 0.38 0.34 rg 0 589 842 6 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 30 566 Td (PHARMACIE TOUBKAL     /     MERISE) Tj ET
+0.07 0.18 0.26 rg BT /B 21 Tf 30 536 Td (Modèle conceptuel des traitements) Tj ET
+0.01 0.38 0.34 rg BT /B 10 Tf 757 566 Td (3 / 3) Tj ET
+0.01 0.38 0.34 rg BT /R 10 Tf 30 515 Td (Chaque événement déclenche une opération. Les sorties indiquent le résultat du traitement.) Tj ET
+0.91 0.96 0.95 rg 30 474 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 40 482 Td (OP09 ou OP11 validée ou consultation) Tj ET
+0.01 0.38 0.34 rg 53 464 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 49 463 Td (v) Tj ET
+0.07 0.18 0.26 rg 30 437 384 24 re f
+1 1 1 rg BT /B 11 Tf 40 445 Td (OP13   /   Détecter le stock faible) Tj ET
+0.94 0.96 0.97 rg 30 380 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 40 421 Td (Comparer la quantité au seuil minimal. Une égalité ne déclenche pas) Tj ET
+0.07 0.18 0.26 rg BT /R 10 Tf 40 408 Td (d'alerte.) Tj ET
+0.91 0.96 0.95 rg 30 354 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 40 363 Td (Oui   /   Stock inférieur au seuil) Tj ET
+0.55 0.18 0.12 rg BT /B 9 Tf 228 363 Td (Non   /   Aucune alerte) Tj ET
+0.91 0.96 0.95 rg 428 474 384 23 re f
+0.01 0.38 0.34 rg BT /B 10 Tf 438 482 Td (Ouverture ou actualisation) Tj ET
+0.01 0.38 0.34 rg 451 464 1 10 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 447 463 Td (v) Tj ET
+0.07 0.18 0.26 rg 428 437 384 24 re f
+1 1 1 rg BT /B 11 Tf 438 445 Td (OP14   /   Afficher le tableau de bord) Tj ET
+0.94 0.96 0.97 rg 428 380 384 57 re f
+0.07 0.18 0.26 rg BT /R 10 Tf 438 421 Td (Compter médicaments, clients, fournisseurs et ventes. Calculer le) Tj ET
+0.07 0.18 0.26 rg BT /R 10 Tf 438 408 Td (chiffre d'affaires et lister les stocks faibles.) Tj ET
+0.91 0.96 0.95 rg 428 354 384 26 re f
+0.01 0.38 0.34 rg BT /B 9 Tf 438 363 Td (Toujours   /   Indicateurs actualisés) Tj ET
+0.07 0.18 0.26 rg BT /B 15 Tf 30 285 Td (Synchronisation de la détection du stock faible) Tj ET
+0.94 0.96 0.97 rg 30 221 250 36 re f
+0.07 0.18 0.26 rg BT /B 11 Tf 43 235 Td (OP09  /  Vente validée) Tj ET
+0.01 0.38 0.34 rg 155 198 1 23 re f
+0.94 0.96 0.97 rg 295 221 250 36 re f
+0.07 0.18 0.26 rg BT /B 11 Tf 308 235 Td (OP11  /  Réception validée) Tj ET
+0.01 0.38 0.34 rg 420 198 1 23 re f
+0.94 0.96 0.97 rg 560 221 250 36 re f
+0.07 0.18 0.26 rg BT /B 11 Tf 573 235 Td (Consultation des alertes) Tj ET
+0.01 0.38 0.34 rg 685 198 1 23 re f
+0.01 0.38 0.34 rg 155 197 531 1 re f
+0.01 0.38 0.34 rg 420 173 1 25 re f
+0.01 0.38 0.34 rg 298 149 244 34 re f
+1 1 1 rg BT /B 11 Tf 315 162 Td (OU     >     OP13  /  Contrôle du stock) Tj ET
+0.07 0.18 0.26 rg BT /R 11 Tf 30 93 Td (Exemple : un stock de 3 unités pour un seuil de 5 déclenche une alerte. Un stock de 5 unités ne la déclenche pas.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000460 00000 n 
+0000004609 00000 n 
+0000004743 00000 n 
+0000009128 00000 n 
+0000009263 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+12011
+%%EOF
