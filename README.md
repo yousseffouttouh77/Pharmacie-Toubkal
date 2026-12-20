@@ -5,7 +5,7 @@ Application de bureau pour gérer les ventes, les approvisionnements et les stoc
 **Projet de fin de module · Systèmes d’information · 2026–2027**  
 Réalisé par **Youssef FOUTTOUH** · Encadré par **M. Essaid El Bachari**
 
-[Rapport du projet](./4_Rapport/) · [Modèles MERISE](./1_Conception_MERISE/) · [Script SQL](./2_Base_de_donnees/pharmacie_db.sql) · [Code Java](./3_Application_Java/src/main/java/ma/pharmacie/)
+[Rapport du projet](./4_Rapport/) · [Modèles MERISE](./1_Conception_MERISE/) · [Script SQL](./2_Base_de_donnees/pharmacie_db.sql) · [Code Java](./3_Application_Java%20-/src/main/java/ma/pharmacie/)
 
 ## Fonctionnalités
 
@@ -35,7 +35,7 @@ Le script crée `pharmacie_toubkal_soutenance` avec neuf tables et des données 
 Le dépôt contient les sources. Exécuter les commandes suivantes dans l’ordre et corriger toute erreur avant de passer à la suivante.
 
 ```powershell
-Set-Location 3_Application_Java
+Set-Location "3_Application_Java -"
 mvn dependency:copy-dependencies "-DoutputDirectory=lib"
 $sources = (Get-ChildItem src -Recurse -Filter *.java).FullName
 javac --release 17 -encoding UTF-8 -cp "lib/*" -d out $sources
